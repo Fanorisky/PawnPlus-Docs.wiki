@@ -30,6 +30,4 @@ Jenis-jenis kontainer yang tersedia di PawnPlus antara lain:
 * [Pools](Pools)
 * [Iterators](Iterators)
 
-Dengan adanya kontainer ini, kamu bisa membangun logika program yang lebih rapi, efisien, dan fleksibel—tanpa harus repot bikin struktur data dari nol seperti di Pawn biasa.
-
----
+Dengan adanya kontainer ini, kamu bisa membangun logika program yang lebih rapi, efisien, dan fleksibel tanpa harus repot bikin struktur data dari nol seperti di Pawn biasa.
