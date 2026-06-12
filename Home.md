@@ -21,11 +21,16 @@ Struktur data fleksibel yang ukurannya bisa berubah-ubah saat runtime:
 
 ### Asynchronous & event
 * [Tasks](Tasks) — `await` non-blocking, ubah event-based jadi alur yang rapi
+* [Threading](Threading) — jalankan kode berat paralel tanpa freeze server
+
+### Regex
+* [Regular expressions](Regular-expressions) — kenali, ambil, & ganti teks berpola
 
 ### Lanjutan
 * [Expressions](Expressions) — "resep operasi" yang bisa dibangun & dieksekusi saat runtime
 * [Handles](Handles) — `shared_ptr` PawnPlus, cleanup objek otomatis
 * [Tag system](Tag-system) — angkat tag jadi runtime, operator overloading & tipe kustom
+* [AMX](AMX) — virtual machine, context, komunikasi antar-script, & forking
 * [Garbage collection dan resource management](Garbage-collection-and-resource-management) — cara GC bekerja & mengelola lifetime objek
 
 ## Tentang PawnPlus

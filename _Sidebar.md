@@ -12,8 +12,12 @@
   * [String formatting](String-formatting)
 * Async & event
   * [Tasks](Tasks)
+  * [Threading](Threading)
+* Regex
+  * [Regular expressions](Regular-expressions)
 * Lanjutan
   * [Expressions](Expressions)
   * [Handles](Handles)
   * [Tag system](Tag-system)
+  * [AMX](AMX)
   * [Garbage collection](Garbage-collection-and-resource-management)
