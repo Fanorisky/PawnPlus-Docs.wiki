@@ -15,6 +15,16 @@ Struktur data fleksibel yang ukurannya bisa berubah-ubah saat runtime:
    * [Pools](Pools) — slot ber-index stabil, pengganti `data[MAX][enum]`
    * [Iterators](Iterators) — cara seragam menelusuri semua kontainer
 
+### Strings
+* [Strings](Strings) — string dinamis yang ukurannya otomatis menyesuaikan isi
+
+### Asynchronous & event
+* [Tasks](Tasks) — `await` non-blocking, ubah event-based jadi alur yang rapi
+
+### Lanjutan
+* [Expressions](Expressions) — "resep operasi" yang bisa dibangun & dieksekusi saat runtime
+* [Handles](Handles) — `shared_ptr` PawnPlus, cleanup objek otomatis
+
 ## Tentang PawnPlus
 
 PawnPlus adalah plugin yang memperluas kemampuan bahasa Pawn dengan tipe data dan teknik yang tidak tersedia secara bawaan, seperti struktur data dinamis, string dinamis, variant, task asinkron, expression, dan banyak lagi.
