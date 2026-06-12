@@ -21,3 +21,8 @@
   * [Tag system](Tag-system)
   * [AMX](AMX)
   * [Garbage collection](Garbage-collection-and-resource-management)
+* Tutorial & catatan
+  * [General tips](General-tips-and-recommendations)
+  * [Initializers & finalizers](Initializers-and-finalizers)
+  * [Configuring the locale](Configuring-the-locale-for-language-and-encoding‐aware-operations)
+  * [Known incompatibilities](Known-incompatibilities)

@@ -33,6 +33,12 @@ Struktur data fleksibel yang ukurannya bisa berubah-ubah saat runtime:
 * [AMX](AMX) — virtual machine, context, komunikasi antar-script, & forking
 * [Garbage collection dan resource management](Garbage-collection-and-resource-management) — cara GC bekerja & mengelola lifetime objek
 
+### Tutorial & catatan
+* [General tips and recommendations](General-tips-and-recommendations) — kebiasaan baik & pola penamaan native
+* [Initializers and finalizers](Initializers-and-finalizers) — kode otomatis saat script load/unload
+* [Configuring the locale](Configuring-the-locale-for-language-and-encoding‐aware-operations) — pengaturan bahasa & encoding
+* [Known incompatibilities](Known-incompatibilities) — konflik dengan plugin lain & solusinya
+
 ## Tentang PawnPlus
 
 PawnPlus adalah plugin yang memperluas kemampuan bahasa Pawn dengan tipe data dan teknik yang tidak tersedia secara bawaan, seperti struktur data dinamis, string dinamis, variant, task asinkron, expression, dan banyak lagi.
