@@ -6,6 +6,18 @@ Di sinilah **Map** berperan. Anggap Map itu seperti **kamus**: kamu cari sebuah 
 
 Map menyimpan daftar pasangan **key-value**, dengan semua key unik. Secara internal menggunakan `std::unordered_map` (default) atau `std::map` (kalau ordered). Map dioptimalkan untuk akses cepat: berikan key, dapatkan value-nya dengan cepat.
 
+```
+      key            value
+  +----------+    +---------+
+  | "Andi"   | -> | 50000   |   map_get(m, "Andi") -> 50000
+  +----------+    +---------+
+  | "Budi"   | -> | 12000   |
+  +----------+    +---------+
+  | 505      | -> | RED     |   key & value boleh tipe apa saja
+  +----------+    +---------+
+   ^ semua key unik
+```
+
 * [Membuat dan menghapus map](#membuat-dan-menghapus-map)
 * [Konvensi penamaan native](#konvensi-penamaan-native)
 * [Menambah: add vs set](#menambah-add-vs-set)

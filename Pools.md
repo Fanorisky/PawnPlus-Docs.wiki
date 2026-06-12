@@ -6,6 +6,20 @@ Bayangkan **Pool** itu seperti **loker di stasiun**. Tiap loker punya nomor (ind
 
 Secara teknis, Pool adalah kumpulan elemen heterogen yang **bisa diidentifikasi lewat index dan bisa ditelusuri** pada dasarnya sebuah multiset linear yang terindeks. Saat objek baru ditambahkan, dia diberi index unik yang sebelumnya belum terpakai. Menambah atau menghapus elemen **tidak mengubah index elemen lain**, dan menyisakan "celah" (gap) bila perlu.
 
+```
+  index:  0      1      2      3
+        +-----+-----+-----+-----+
+        |  A  |  B  |  C  |  D  |
+        +-----+-----+-----+-----+
+                 |
+                 v  pool_remove(p, 1)
+        +-----+-----+-----+-----+
+        |  A  | gap |  C  |  D  |   <- index C & D TIDAK berubah,
+        +-----+-----+-----+-----+      slot 1 jadi "gap" yang siap dipakai ulang
+```
+
+Bandingkan dengan List, di mana menghapus index 1 akan menggeser C->1, D->2 (index berubah).
+
 * [Kenapa pool, bukan list?](#kenapa-pool-bukan-list)
 * [Operasi dasar](#operasi-dasar)
 * [Iterasi](#iterasi)

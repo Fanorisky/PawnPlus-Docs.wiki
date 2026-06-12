@@ -6,6 +6,17 @@ Anggap iterator itu seperti **jari telunjuk yang menunjuk satu elemen** di dalam
 
 Iterator adalah objek mirip [variant](Variants) yang berisi referensi ke sebuah kontainer plus posisi di dalamnya. Semua iterator berbagi set operasi dasar yang sama, jadi iterator list dan iterator map dimanipulasi dengan fungsi yang sama.
 
+```
+                iter_move_next(i) -->
+            +-----+-----+-----+-----+
+  List:     | 10  | 20  | 30  | 40  |
+            +-----+-----+-----+-----+
+               ^
+               i (menunjuk elemen ke-0)
+
+  iter_get(i) -> 10 ... iter_move_next(i) ... iter_get(i) -> 20
+```
+
 * [Konsep dasar](#konsep-dasar)
 * [Inside vs outside](#inside-vs-outside)
 * [Pergerakan](#pergerakan)
@@ -39,6 +50,16 @@ assert list_get(l, 1) == 4 && list_size(l) == 3;
 ## Inside vs outside
 
 Beda dengan C++ yang punya konsep iterator "end", PawnPlus memakai konsep **inside / outside**. Iterator bisa berada "di dalam" kontainer (menunjuk elemen valid) atau "di luar" (tidak menunjuk apa-apa). Cek dengan `iter_inside`:
+
+```
+  inside  -> menunjuk elemen valid:      outside -> tidak menunjuk apa-apa:
+  +-----+-----+-----+                    +-----+-----+-----+
+  | 10  | 20  | 30  |                    | 10  | 20  | 30  |  [_]
+  +-----+-----+-----+                    +-----+-----+-----+   ^
+           ^                                                   i (di luar)
+           i   iter_inside(i) == true        iter_inside(i) == false
+```
+
 
 ```pawn
 for_list(i : l)   // makro ini otomatis loop selama iter_inside(i) true

@@ -4,6 +4,18 @@ Kalau [List](Lists) biasa itu ibarat "rak buku" di mana semua buku berjajar rapi
 
 Secara internal, Linked list menggunakan `std::list<std::shared_ptr>` dari C++. Sama seperti List, dia heterogen (bisa menyimpan tipe campuran lewat [variant](Variants)) dan ukurannya dinamis.
 
+```
+  +-----+      +-----+      +-----+      +-----+
+  |  1  |<---->|  3  |<---->|  3  |<---->|  4  |
+  +-----+      +-----+      +-----+      +-----+
+   tiap node menyimpan "link" ke node sebelum & sesudahnya
+
+  sisip "2" di tengah = cukup ubah 2 link, node lain TIDAK bergeser:
+  +-----+      +-----+      +-----+
+  |  1  |<---->|  2  |<---->|  3  | ...
+  +-----+      +-----+      +-----+
+```
+
 * [Kapan pakai linked list, bukan list biasa?](#kapan-pakai-linked-list)
 * [Operasi dasar](#operasi-dasar)
 * [Kekuatan utama: sisip & hapus di tengah](#kekuatan-utama)

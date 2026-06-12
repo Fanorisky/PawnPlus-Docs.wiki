@@ -4,6 +4,15 @@ Bayangkan kamu punya sebuah kotak ajaib. Kotak ini bisa kamu isi apa saja: angka
 
 Nah, kotak ajaib itulah yang disebut **Variant** di PawnPlus.
 
+```
+  Pawn biasa (cell)          Variant
+  +-----------+         +-----------+-----------+
+  |  1078523331  |  -->  |   value   |    tag    |
+  +-----------+         |   3.14    |  Float:   |
+   "cuma angka mentah"   +-----------+-----------+
+                          "value + tag tersimpan"
+```
+
 Di Pawn biasa, semua nilai pada dasarnya cuma sebuah `cell` (angka 32-bit). Kalau kamu simpan `1.5` ke variabel tanpa tag, Pawn nggak tahu lagi kalau itu sebenarnya float, dia cuma lihat angka mentahnya. Tag (`Float:`, `bool:`, dsb.) cuma "hint" saat compile, dan hilang saat runtime. Variant memperbaiki ini: dia menyimpan **nilai + tag-nya sekaligus** secara runtime.
 
 * [Kenapa butuh variant?](#kenapa-butuh-variant)
@@ -169,6 +178,14 @@ assert !strcmp(arr, "def");
 ## Jenis-jenis variant
 
 Sebuah variant bisa dibangun dari empat jenis nilai: **single cell** (tag apa pun), **array** (tag apa pun, dimensi apa pun), **string** (array tanpa tag), atau **variant lain**.
+
+```
+   single cell      array            string         null
+  +---------+   +---+---+---+   +---+---+---+---+   +-------+
+  |   42    |   | 1 | 2 | 3 |   | h | a | l | o |   | (none)|
+  +---------+   +---+---+---+   +---+---+---+---+   +-------+
+   sizeof 1       sizeof 3        tag 'char'        VAR_NULL
+```
 
 Ada perbedaan penting antara variant dari array dan variant dari string. Secara internal, string variant punya tag khusus `char` yang membuatnya tidak kompatibel dengan array biasa:
 

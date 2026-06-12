@@ -6,6 +6,14 @@ Ingat masalah array statis yang kita bahas di halaman [Dynamic containers](Dynam
 
 Secara internal, List di PawnPlus menggunakan `std::vector` dari C++ yaitu kontainer linear yang ukurannya bisa berubah-ubah. List bersifat **heterogen**: dia bisa menyimpan nilai dengan tipe apa pun karena setiap elemen disimpan sebagai [variant](Variants).
 
+```
+  index:    0     1      2       3
+          +-----+-----+-------+-------+
+  List:   | 10  | 4.5 | "abc" | true  | <- bisa tambah terus ke kanan
+          +-----+-----+-------+-------+      (size bertambah otomatis)
+            ^ akses by index = O(1) (cepat)
+```
+
 * [Membuat dan menghapus list](#membuat-dan-menghapus-list)
 * [Menambah elemen](#menambah-elemen)
 * [Mengambil elemen](#mengambil-elemen)
@@ -149,6 +157,15 @@ for_list(i : l)
 Ini bagian yang sering bikin bingung pemula, jadi mari kita perjelas dengan contoh.
 
 Semua variant yang **disimpan langsung** (cell, array, atau null) di dalam list akan ikut terhapus saat list dihapus. Tapi **referensi** ke objek PawnPlus lain (seperti list lain) **tidak** ikut terhapus, karena objek itu punya lifetime sendiri:
+
+```
+  list_delete(l):                  list_delete_deep(l):
+  +-----+-----+                    +-----+-----+
+  |  1  | [l2]| --> X (l hapus)    |  1  | [l2]| --> X
+  +-----+-----+      |             +-----+-----+      |
+                     v                                v
+                  [ l2 ]  masih hidup            [ l2 ] ikut terhapus
+```
 
 ```pawn
 new List:l = list_new();
