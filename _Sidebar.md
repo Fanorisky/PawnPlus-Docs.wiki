@@ -9,8 +9,11 @@
   * [Iterators](Iterators)
 * Strings
   * [Strings](Strings)
+  * [String formatting](String-formatting)
 * Async & event
   * [Tasks](Tasks)
 * Lanjutan
   * [Expressions](Expressions)
   * [Handles](Handles)
+  * [Tag system](Tag-system)
+  * [Garbage collection](Garbage-collection-and-resource-management)

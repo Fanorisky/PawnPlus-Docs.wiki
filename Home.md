@@ -17,6 +17,7 @@ Struktur data fleksibel yang ukurannya bisa berubah-ubah saat runtime:
 
 ### Strings
 * [Strings](Strings) — string dinamis yang ukurannya otomatis menyesuaikan isi
+* [String formatting](String-formatting) — formatting canggih dengan brace syntax & banyak selector
 
 ### Asynchronous & event
 * [Tasks](Tasks) — `await` non-blocking, ubah event-based jadi alur yang rapi
@@ -24,6 +25,8 @@ Struktur data fleksibel yang ukurannya bisa berubah-ubah saat runtime:
 ### Lanjutan
 * [Expressions](Expressions) — "resep operasi" yang bisa dibangun & dieksekusi saat runtime
 * [Handles](Handles) — `shared_ptr` PawnPlus, cleanup objek otomatis
+* [Tag system](Tag-system) — angkat tag jadi runtime, operator overloading & tipe kustom
+* [Garbage collection dan resource management](Garbage-collection-and-resource-management) — cara GC bekerja & mengelola lifetime objek
 
 ## Tentang PawnPlus
 
